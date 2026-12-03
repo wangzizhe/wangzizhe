@@ -1,7 +1,6 @@
-![wukong](./assets/images/wukong-2.webp)
-
+[![Watch the Pufibara demo on YouTube](./assets/images/pufibara-cover.jpg)](https://youtu.be/tQVNVM2X5EE)
 <p align="center">
-  <a href="https://youtu.be/2nGWcR4SY3E">https://youtu.be/2nGWcR4SY3E</a>
+  <a href="https://pufibara.com">https://pufibara.com</a><br />
   <img src="https://capsule-render.vercel.app/api?type=rect&color=E5E7EB&height=2&section=header&width=420" alt="" />
 </p>
 
