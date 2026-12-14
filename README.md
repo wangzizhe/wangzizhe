@@ -4,7 +4,12 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=E5E7EB&height=2&section=header&width=420" alt="" />
 </p>
 
-![I find beauty in a racing line. I explore Deep Learning out of curiosity. I collect moments in light. I lose track of time at the piano. I take my work seriously, myself less so.](./assets/intro.svg)
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/intro-mobile.svg" />
+    <img alt="I find beauty in a racing line. I explore Deep Learning out of curiosity. I collect moments in light. I lose track of time at the piano. I take my work seriously, myself less so." src="./assets/intro.svg" />
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://zizhe.wang"><img src="https://img.shields.io/badge/Website-Portfolio-0EA5E9?style=flat" alt="website" /></a>
