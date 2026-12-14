@@ -1,4 +1,9 @@
-[![Watch the Pufibara demo on YouTube](./assets/images/pufibara-cover.jpg)](https://youtu.be/tQVNVM2X5EE)
+<a href="https://youtu.be/tQVNVM2X5EE">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/images/pufibara-cover-dark.jpg">
+    <img alt="Watch the Pufibara demo on YouTube" src="./assets/images/pufibara-cover.jpg">
+  </picture>
+</a>
 <p align="center">
   <a href="https://pufibara.com">https://pufibara.com</a><br />
   <img src="https://capsule-render.vercel.app/api?type=rect&color=E5E7EB&height=2&section=header&width=420" alt="" />
